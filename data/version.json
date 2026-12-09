@@ -4,9 +4,9 @@
   "sha256": "e2862566d1c73f19788472d721d53b6d0c45c947bd37954dd1fb2a71e304b663",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/rezaa2544/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.9.4",
+  "apkVersion": "1.9.5",
   "apkUrl": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "063adaa12bd7035b48f900a47f48e04b505a999e5a7648f24103d50b3af7322b",
+  "apkSha256": "722815060be99e0ef62aa45886a0c2999edd3c4c8d78ff953bcd3609f2a0899f",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -51,6 +51,10 @@
     "1.9.3": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.9.3.bsdiff",
       "size": 2345660
+    },
+    "1.9.4": {
+      "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.9.4.bsdiff",
+      "size": 810023
     }
   },
   "familyecho": "1A1euLDehGgywYhzA3P90If+pqxyw8pt1+Cyh+rRmSOusGRbvfGxj8vMFtgPZkbtOWpKwG0zaiE61hqKJmXL1fu0frDbg9AipNn//yV/66Q+BcHoj4s22XS6CtcOIRN6Y1nztSxHaS8vNHp7Lgc="
