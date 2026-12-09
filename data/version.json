@@ -1,0 +1,17 @@
+{
+  "dataVersion": 2026120901,
+  "count": 40675,
+  "sha256": "e2862566d1c73f19788472d721d53b6d0c45c947bd37954dd1fb2a71e304b663",
+  "serverUrl": "",
+  "dataUrl": "https://raw.githubusercontent.com/rezaa2544/bagzadeh-apk/master/data/data.enc",
+  "apkVersion": "1.4.0",
+  "apkUrl": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
+  "apkSha256": "ee253e71b910fdffa710e692337229d0984fed97d826c897f75c938cb163a884",
+  "apkPatches": {
+    "1.3.0": {
+      "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
+      "size": 2844355
+    }
+  },
+  "familyecho": "1A1euLDehGgywYhzA3P90If+pqxyw8pt1+Cyh+rRmSOusGRbvfGxj8vMFtgPZkbtOWpKwG0zaiE61hqKJmXL1fu0frDbg9AipNn//yV/66Q+BcHoj4s22XS6CtcOIRN6Y1nztSxHaS8vNHp7Lgc="
+}
