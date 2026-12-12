@@ -6,7 +6,7 @@
   "dataUrl": "https://raw.githubusercontent.com/rezaa2544/bagzadeh-apk/master/data/data.enc",
   "apkVersion": "1.16.0",
   "apkUrl": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "56a40ed3ce700ddbf7e89923bdf19e181a14296b6321632f09b1c5d11065ba81",
+  "apkSha256": "db54e1691ccb6661301d8d47c3fa6cc398bdab64208beee3890d984233f274b2",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
